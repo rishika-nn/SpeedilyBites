@@ -1,0 +1,21 @@
+{
+  "name": "speedilybites-fullstack",
+  "version": "1.0.0",
+  "description": "Full-stack MERN food recommendation website",
+  "main": "index.js",
+  "scripts": {
+    "start": "concurrently \"npm run server\" \"npm run client\"",
+    "server": "cd backend && npm run dev",
+    "client": "cd frontend && npm start",
+    "build": "cd frontend && npm run build",
+    "install-all": "npm install && cd backend && npm install && cd ../frontend && npm install",
+    "seed": "cd backend && npm run seed",
+    "dev": "concurrently \"npm run server\" \"npm run client\""
+  },
+  "keywords": ["food", "recommendation", "mern", "react", "node", "mongodb"],
+  "author": "",
+  "license": "ISC",
+  "devDependencies": {
+    "concurrently": "^8.2.0"
+  }
+}
